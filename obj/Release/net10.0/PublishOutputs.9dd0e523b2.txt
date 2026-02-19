@@ -1,0 +1,4 @@
+F:\1Microsoft Full-Stack Developer\ASP.NET Core\DevOps\MyBlazorApp\publish\wwwroot\index.html
+F:\1Microsoft Full-Stack Developer\ASP.NET Core\DevOps\MyBlazorApp\publish\MyBlazorApp.runtimeconfig.json
+F:\1Microsoft Full-Stack Developer\ASP.NET Core\DevOps\MyBlazorApp\publish\dotnet.js
+F:\1Microsoft Full-Stack Developer\ASP.NET Core\DevOps\MyBlazorApp\publish\web.config
