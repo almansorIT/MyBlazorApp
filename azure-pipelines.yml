@@ -2,8 +2,7 @@ trigger:
 - main
 
 pool:
-  name: Default   # استخدم الـ Self‑Hosted Agent
-  demands: Agent.Name -equals MANS-PC
+  name: Default
 
 variables:
   solution: '**/*.sln'
